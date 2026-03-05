@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AutoMapperProfiles/AutoMapperProfiles.csproj" Id="e66998a4-e3bd-44b8-890f-3201ceb03003" />
+  <Project Path="BillPull.Api/BillPull.Api.csproj" Id="9cc71548-b251-4e73-b8b0-6555ed007a02" />
+  <Project Path="BillPull.Data/BillPull.Data.csproj" />
+  <Project Path="BillPull.EFCore/BillPull.EFCore.csproj" />
+  <Project Path="BillPull.Utilities/BillPull.Utilities.csproj" />
+</Solution>
